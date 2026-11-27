@@ -75,7 +75,9 @@ Setiap bagian kalimat dibacakan dalam bahasanya sendiri: kalimat yang dibacakan 
 Hanya bahasa yang punya suara terpasang di Windows yang bisa dibacakan. Bahasa tersebut tercantum di **Bahasa yang bisa dibacakan sekarang**. Pesan dalam bahasa lain dilewati (bagian kalimat lainnya tetap dibacakan). Untuk membacakan lebih banyak bahasa, tambahkan suaranya di Windows, lihat di bawah.
 :::
 
-### Menambahkan Bahasa Suara di Windows {#windows-voices}
+<a id="windows-voices"></a>
+
+### Menambahkan Bahasa Suara di Windows
 
 1. Di aplikasi, klik **Buka pengaturan ucapan Windows** (di bawah **Suara**). Anda juga bisa membuka sendiri **Pengaturan** → **Waktu & bahasa** → **Ucapan** di Windows.
 2. Di **Kelola suara**, klik **Tambahkan suara**.

@@ -75,7 +75,9 @@ Cümlenin her bölümü kendi dilinde okunur: okunacak metin uygulamanın dilind
 Yalnızca Windows'ta sesi yüklü olan diller okunabilir. Bunlar **Şu an okunabilen diller** altında listelenir. Başka bir dildeki mesaj atlanır (cümlenin geri kalanı yine okunur). Daha fazla dil okutmak için aşağıda anlatıldığı gibi Windows'ta seslerini ekleyin.
 :::
 
-### Windows'ta Ses Dili Ekleme {#windows-voices}
+<a id="windows-voices"></a>
+
+### Windows'ta Ses Dili Ekleme
 
 1. Uygulamada **Windows konuşma ayarlarını aç** düğmesine tıklayın (**Ses** altında). Windows'ta **Ayarlar** → **Saat ve dil** → **Konuşma** sayfasını kendiniz de açabilirsiniz.
 2. **Sesleri yönet** altında **Ses ekle** düğmesine tıklayın.

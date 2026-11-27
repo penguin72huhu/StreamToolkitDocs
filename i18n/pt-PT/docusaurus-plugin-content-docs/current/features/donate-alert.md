@@ -75,7 +75,9 @@ Cada parte da frase é lida na sua própria língua: a frase falada na língua d
 Só podem ser lidas as línguas que têm uma voz instalada no Windows. Aparecem em **Línguas que pode ler agora**. Uma mensagem em qualquer outra língua é saltada (o resto da frase continua a ser lido). Para ler mais línguas, adicione as respetivas vozes no Windows, como se explica abaixo.
 :::
 
-### Adicionar línguas de voz no Windows {#windows-voices}
+<a id="windows-voices"></a>
+
+### Adicionar línguas de voz no Windows
 
 1. Na aplicação, clique em **Abrir definições de voz do Windows** (em **Voz**). Também pode abrir **Definições** → **Hora e idioma** → **Voz** do Windows.
 2. Em **Gerir vozes**, clique em **Adicionar vozes**.

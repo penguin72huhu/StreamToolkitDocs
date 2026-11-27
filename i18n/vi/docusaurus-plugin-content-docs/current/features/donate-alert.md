@@ -75,7 +75,9 @@ Mỗi phần của câu được đọc bằng ngôn ngữ riêng của nó: câ
 Chỉ đọc được những ngôn ngữ đã cài giọng nói trong Windows. Các ngôn ngữ này được liệt kê trong **Ngôn ngữ đọc được hiện tại**. Lời nhắn bằng ngôn ngữ khác sẽ bị bỏ qua (phần còn lại của câu vẫn được đọc). Để đọc thêm ngôn ngữ, hãy thêm giọng nói của chúng trong Windows, xem bên dưới.
 :::
 
-### Thêm ngôn ngữ giọng nói trong Windows {#windows-voices}
+<a id="windows-voices"></a>
+
+### Thêm ngôn ngữ giọng nói trong Windows
 
 1. Trong ứng dụng, bấm **Mở cài đặt giọng nói Windows** (dưới **Giọng nói**). Bạn cũng có thể tự mở **Cài đặt** → **Thời gian & ngôn ngữ** → **Giọng nói** của Windows.
 2. Trong **Quản lý giọng nói**, bấm **Thêm giọng nói**.

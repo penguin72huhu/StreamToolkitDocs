@@ -75,7 +75,9 @@ Každá část věty se čte ve svém vlastním jazyce: čtený text v jazyce ap
 Číst lze jen jazyky, které mají ve Windows nainstalovaný hlas. Jsou uvedeny v části **Jazyky, které nyní umí číst**. Zpráva v jiném jazyce se přeskočí (zbytek věty se přesto přečte). Chcete-li číst více jazyků, přidejte jejich hlasy ve Windows, viz níže.
 :::
 
-### Přidání jazyků hlasu ve Windows {#windows-voices}
+<a id="windows-voices"></a>
+
+### Přidání jazyků hlasu ve Windows
 
 1. V aplikaci klikněte na **Otevřít nastavení řeči Windows** (pod **Hlas**). Můžete také sami otevřít ve Windows **Nastavení** → **Čas a jazyk** → **Řeč**.
 2. V části **Spravovat hlasy** klikněte na **Přidat hlasy**.

@@ -75,7 +75,9 @@ Varje del av meningen läses på sitt eget språk: den upplästa texten på appe
 Bara språk som har en röst installerad i Windows kan läsas upp. De visas under **Språk som kan läsas nu**. Ett meddelande på ett annat språk hoppas över (resten av meningen läses ändå). Om du vill läsa fler språk lägger du till deras röster i Windows, se nedan.
 :::
 
-### Lägga till röstspråk i Windows {#windows-voices}
+<a id="windows-voices"></a>
+
+### Lägga till röstspråk i Windows
 
 1. Klicka på **Öppna Windows talinställningar** i appen (under **Röst**). Du kan också själv öppna **Inställningar** → **Tid och språk** → **Tal** i Windows.
 2. Klicka på **Lägg till röster** under **Hantera röster**.

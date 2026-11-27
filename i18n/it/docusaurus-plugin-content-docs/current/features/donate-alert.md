@@ -75,7 +75,9 @@ Ogni parte della frase viene letta nella propria lingua: la frase letta nella li
 Si possono leggere solo le lingue che hanno una voce installata in Windows. Sono elencate in **Lingue che può leggere ora**. Un messaggio in qualsiasi altra lingua viene saltato (il resto della frase viene comunque letto). Per leggere più lingue, aggiungi le loro voci in Windows, vedi sotto.
 :::
 
-### Aggiungere lingue vocali in Windows {#windows-voices}
+<a id="windows-voices"></a>
+
+### Aggiungere lingue vocali in Windows
 
 1. Nell'app, fai clic su **Apri le impostazioni vocali di Windows** (sotto **Voce**). Puoi anche aprire tu stesso **Impostazioni** → **Data/ora e lingua** → **Voce** di Windows.
 2. In **Gestisci voci**, fai clic su **Aggiungi voci**.

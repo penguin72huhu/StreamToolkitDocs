@@ -75,7 +75,9 @@ Cada parte de la frase se lee en su propio idioma: la frase leída en el idioma 
 Solo se pueden leer los idiomas que tienen una voz instalada en Windows. Aparecen en **Idiomas que puede leer ahora**. Un mensaje en cualquier otro idioma se omite (el resto de la frase sí se lee). Para leer más idiomas, agrega sus voces en Windows, como se explica abajo.
 :::
 
-### Agregar idiomas de voz en Windows {#windows-voices}
+<a id="windows-voices"></a>
+
+### Agregar idiomas de voz en Windows
 
 1. En la app, haz clic en **Abrir la configuración de voz de Windows** (en **Voz**). También puedes abrir tú mismo **Configuración** → **Hora e idioma** → **Voz** de Windows.
 2. En **Administrar voces**, haz clic en **Agregar voces**.

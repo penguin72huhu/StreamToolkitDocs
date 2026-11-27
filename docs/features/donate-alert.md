@@ -75,7 +75,9 @@ Each part of the line is read in its own language: the spoken line in the app's 
 Only languages that have a voice installed in Windows can be read. They are listed under **Languages it can read now**. A message in any other language is skipped (the rest of the line is still read). To read more languages, add their voices in Windows, see below.
 :::
 
-### Adding Voice Languages in Windows {#windows-voices}
+<a id="windows-voices"></a>
+
+### Adding Voice Languages in Windows
 
 1. In the app, click **Open Windows speech settings** (under **Voice**). You can also open Windows **Settings** → **Time & language** → **Speech** yourself.
 2. Under **Manage voices**, click **Add voices**.

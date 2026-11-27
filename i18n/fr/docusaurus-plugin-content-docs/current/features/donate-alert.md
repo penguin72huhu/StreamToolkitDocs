@@ -75,7 +75,9 @@ Chaque partie de la phrase est lue dans sa propre langue : la phrase lue dans la
 Seules les langues qui ont une voix installée dans Windows peuvent être lues. Elles sont listées sous **Langues lues actuellement**. Un message dans une autre langue est ignoré (le reste de la phrase est quand même lu). Pour lire plus de langues, ajoutez leurs voix dans Windows, voir ci-dessous.
 :::
 
-### Ajouter des langues de voix dans Windows {#windows-voices}
+<a id="windows-voices"></a>
+
+### Ajouter des langues de voix dans Windows
 
 1. Dans l'application, cliquez sur **Ouvrir les paramètres vocaux de Windows** (sous **Voix**). Vous pouvez aussi ouvrir vous-même **Paramètres** → **Heure et langue** → **Voix** dans Windows.
 2. Sous **Gérer les voix**, cliquez sur **Ajouter des voix**.

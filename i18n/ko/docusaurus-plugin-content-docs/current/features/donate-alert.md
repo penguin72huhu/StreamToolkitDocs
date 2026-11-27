@@ -75,7 +75,9 @@ PayPal, Stripe, O'Pay, ECPay 연결 방법은 [PayPal](../payments/paypal), [Str
 Windows에 음성이 설치된 언어만 읽을 수 있습니다. 이 언어들은 **현재 읽을 수 있는 언어**에 표시됩니다. 다른 언어의 메시지는 건너뜁니다(문장의 나머지는 그대로 읽습니다). 더 많은 언어를 읽으려면 아래 방법으로 Windows에 음성을 추가하세요.
 :::
 
-### Windows에 음성 언어 추가하기 {#windows-voices}
+<a id="windows-voices"></a>
+
+### Windows에 음성 언어 추가하기
 
 1. 앱의 **음성** 아래에서 **Windows 음성 설정 열기**를 클릭합니다. Windows **설정** → **시간 및 언어** → **음성**을 직접 열어도 됩니다.
 2. **음성 관리**에서 **음성 추가**를 클릭합니다.

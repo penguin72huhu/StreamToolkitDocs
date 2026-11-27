@@ -75,7 +75,9 @@ Każda część zdania jest czytana we własnym języku: odczytywany tekst w ję
 Można odczytywać tylko języki, które mają zainstalowany głos w Windows. Są one wymienione w **Języki, które można teraz czytać**. Wiadomość w innym języku jest pomijana (reszta zdania jest nadal odczytywana). Aby odczytywać więcej języków, dodaj ich głosy w Windows, patrz niżej.
 :::
 
-### Dodawanie języków głosu w Windows {#windows-voices}
+<a id="windows-voices"></a>
+
+### Dodawanie języków głosu w Windows
 
 1. W aplikacji kliknij **Otwórz ustawienia mowy Windows** (pod **Głos**). Możesz też samodzielnie otworzyć w Windows **Ustawienia** → **Czas i język** → **Mowa**.
 2. W sekcji **Zarządzaj głosami** kliknij **Dodaj głosy**.

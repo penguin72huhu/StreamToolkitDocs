@@ -75,7 +75,9 @@ Jeder Teil des Satzes wird in seiner eigenen Sprache gelesen: der gesprochene Te
 Vorgelesen werden nur Sprachen, für die in Windows eine Stimme installiert ist. Sie stehen unter **Sprachen, die vorgelesen werden können**. Eine Nachricht in einer anderen Sprache wird übersprungen (der Rest des Satzes wird trotzdem gelesen). Für mehr Sprachen füge ihre Stimmen in Windows hinzu, siehe unten.
 :::
 
-### Sprachen für die Sprachausgabe in Windows hinzufügen {#windows-voices}
+<a id="windows-voices"></a>
+
+### Sprachen für die Sprachausgabe in Windows hinzufügen
 
 1. Klicke in der App auf **Windows-Spracheinstellungen öffnen** (unter **Stimme**). Du kannst in Windows auch selbst **Einstellungen** → **Zeit und Sprache** → **Spracherkennung** öffnen.
 2. Klicke unter **Stimmen verwalten** auf **Stimmen hinzufügen**.

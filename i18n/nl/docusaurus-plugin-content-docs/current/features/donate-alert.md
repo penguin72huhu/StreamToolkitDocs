@@ -75,7 +75,9 @@ Elk deel van de zin wordt in zijn eigen taal voorgelezen: de uitgesproken tekst 
 Alleen talen waarvoor een stem in Windows is geïnstalleerd, kunnen worden voorgelezen. Ze staan onder **Talen die nu voorgelezen kunnen worden**. Een bericht in een andere taal wordt overgeslagen (de rest van de zin wordt wel voorgelezen). Wil je meer talen laten voorlezen, voeg dan hun stemmen toe in Windows, zie hieronder.
 :::
 
-### Spraaktalen toevoegen in Windows {#windows-voices}
+<a id="windows-voices"></a>
+
+### Spraaktalen toevoegen in Windows
 
 1. Klik in de app op **Spraakinstellingen van Windows openen** (onder **Stem**). Je kunt ook zelf in Windows **Instellingen** → **Tijd en taal** → **Spraak** openen.
 2. Klik onder **Stemmen beheren** op **Stemmen toevoegen**.
