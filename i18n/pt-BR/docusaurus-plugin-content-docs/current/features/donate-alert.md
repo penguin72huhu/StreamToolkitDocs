@@ -53,6 +53,47 @@ Para conectar PayPal, Stripe, O'Pay ou ECPay, veja [PayPal](../payments/paypal),
 | **Converter automaticamente para a própria moeda** | Ligado por padrão. Mostra o valor convertido para a **Moeda das doações** definida na página Configurações. |
 | **Tempo de exibição** | Quanto tempo cada alerta fica na tela, em segundos. Padrão: 6. |
 
+### Leitura em voz alta
+
+Marque **Ler as mensagens de doação em voz alta** e o alerta no OBS lê a mensagem do doador em voz alta, usando as vozes integradas do Windows. Não é preciso instalar nada no app. As mensagens são lidas no próprio áudio do alerta, então **Controlar áudio via OBS** também vale para elas.
+
+| Campo | Descrição |
+|-------|-----------|
+| **Plataforma de integração** | De quais plataformas as doações são lidas. |
+| **Frase falada** | O que é lido. `{name}` = nome do doador, `{amount}` = valor, `{message}` = mensagem. Deixe vazio para usar o padrão. |
+| **Sem mensagem** | **Ler só nome e valor** ou **Não ler**. |
+| **Valor mínimo** | Doações abaixo deste valor (na sua própria moeda) não são lidas. 0 = ler todas. |
+| **Ler no máximo** | Mensagens longas são cortadas neste número de caracteres. Links e emojis nunca são lidos. |
+| **Palavras bloqueadas** | Uma palavra por linha. Quando o nome ou a mensagem contém uma: **Pular tudo** ou **Pular só a palavra**. |
+| **Voz** | Os idiomas que podem ser lidos agora e qual voz do Windows lê cada um (**Automático** prefere uma voz feminina). **Velocidade**, **Tom** e **Volume** valem para todos. |
+| **Prévia** | Digite um nome e uma mensagem de teste e clique em **▶ Ouvir** para escutar. Nada é enviado ao OBS. |
+| **Atalho para pular a voz** | Para a fala que está tocando. **Pular voz atual** faz o mesmo com um clique. |
+
+Cada parte da frase é lida no seu próprio idioma: a frase falada no idioma do app, e o nome e a mensagem do doador no idioma em que foram escritos.
+
+:::warning Só os idiomas instalados são lidos
+Só podem ser lidos os idiomas que têm uma voz instalada no Windows. Eles aparecem em **Idiomas que pode ler agora**. Uma mensagem em qualquer outro idioma é pulada (o resto da frase ainda é lido). Para ler mais idiomas, adicione as vozes deles no Windows, veja abaixo.
+:::
+
+### Adicionar idiomas de voz no Windows {#windows-voices}
+
+1. No app, clique em **Abrir configurações de fala do Windows** (em **Voz**). Você também pode abrir por conta própria **Configurações** → **Hora e idioma** → **Fala** do Windows.
+2. Em **Gerenciar vozes**, clique em **Adicionar vozes**.
+3. Marque os idiomas que quiser e clique em **Adicionar**. O Windows faz o download, o que pode levar alguns minutos.
+4. De volta ao app, clique em **Detectar novamente**. Os novos idiomas aparecem em **Idiomas que pode ler agora**.
+
+Se um idioma não aparecer depois de **Detectar novamente**, reinicie o Stream Toolkit. Se ainda não aparecer, adicione o idioma em **Configurações** → **Hora e idioma** → **Idioma e região** → **Adicionar um idioma**, confira se **Conversão de texto em fala** está marcado e tente de novo.
+
+:::note
+- Adicionar vozes exige conexão com a internet e pode pedir permissão de administrador.
+- As "vozes naturais" adicionadas nas configurações do Narrador só funcionam no Narrador e não podem ser usadas por outros apps.
+- Alguns idiomas só têm voz masculina. Nesse caso, essa voz é usada.
+:::
+
+:::info Versão de teste
+A leitura em voz alta só está disponível na versão completa.
+:::
+
 ## Aba Aparência
 
 ### Pré-visualização

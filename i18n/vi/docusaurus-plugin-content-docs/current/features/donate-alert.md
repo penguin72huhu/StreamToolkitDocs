@@ -53,6 +53,47 @@ Nếu phòng chat trực tiếp YouTube chưa được liên kết, dòng đó h
 | **Tự động quy đổi sang tiền tệ của bạn** | Mặc định bật. Hiển thị số tiền đã quy đổi sang **Tiền tệ ủng hộ** được đặt trong trang Cài đặt. |
 | **Thời gian hiển thị** | Thời gian mỗi thông báo hiển thị trên màn hình, tính bằng giây. Mặc định: 6. |
 
+### Đọc bằng giọng nói
+
+Tích chọn **Đọc to lời nhắn quyên góp** và thông báo trong OBS sẽ đọc to lời nhắn của người ủng hộ bằng giọng nói có sẵn trong Windows. Không cần cài thêm gì trong ứng dụng. Lời nhắn được đọc trong chính âm thanh của thông báo, nên **Điều khiển âm thanh qua OBS** cũng áp dụng cho chúng.
+
+| Trường | Mô tả |
+|--------|-------|
+| **Nền tảng kết nối** | Khoản quyên góp từ nền tảng nào sẽ được đọc. |
+| **Câu được đọc** | Nội dung được đọc. `{name}` = tên người ủng hộ, `{amount}` = số tiền, `{message}` = lời nhắn. Để trống để dùng mặc định. |
+| **Khi không có lời nhắn** | **Chỉ đọc tên và số tiền** hoặc **Không đọc**. |
+| **Số tiền tối thiểu** | Khoản quyên góp dưới số tiền này (theo đơn vị tiền tệ của bạn) sẽ không được đọc. 0 = đọc tất cả. |
+| **Đọc tối đa** | Lời nhắn dài sẽ bị cắt còn số ký tự này. Liên kết và emoji không bao giờ được đọc. |
+| **Từ bị chặn** | Mỗi dòng một từ. Khi tên hoặc lời nhắn có chứa một từ trong đó: **Bỏ qua toàn bộ** hoặc **Chỉ bỏ qua từ đó**. |
+| **Giọng nói** | Các ngôn ngữ đọc được hiện tại, và giọng Windows nào đọc từng ngôn ngữ (**Tự động** ưu tiên giọng nữ). **Tốc độ**, **Cao độ** và **Âm lượng** áp dụng cho tất cả. |
+| **Nghe thử** | Nhập tên và lời nhắn thử rồi bấm **▶ Nghe** để nghe. Không có gì được gửi tới OBS. |
+| **Phím tắt bỏ qua giọng đọc** | Dừng giọng đọc đang phát. **Bỏ qua giọng đọc hiện tại** làm điều tương tự bằng một cú bấm. |
+
+Mỗi phần của câu được đọc bằng ngôn ngữ riêng của nó: câu được đọc dùng ngôn ngữ của ứng dụng, còn tên và lời nhắn của người ủng hộ dùng ngôn ngữ mà chúng được viết.
+
+:::warning Chỉ đọc các ngôn ngữ đã cài đặt
+Chỉ đọc được những ngôn ngữ đã cài giọng nói trong Windows. Các ngôn ngữ này được liệt kê trong **Ngôn ngữ đọc được hiện tại**. Lời nhắn bằng ngôn ngữ khác sẽ bị bỏ qua (phần còn lại của câu vẫn được đọc). Để đọc thêm ngôn ngữ, hãy thêm giọng nói của chúng trong Windows, xem bên dưới.
+:::
+
+### Thêm ngôn ngữ giọng nói trong Windows {#windows-voices}
+
+1. Trong ứng dụng, bấm **Mở cài đặt giọng nói Windows** (dưới **Giọng nói**). Bạn cũng có thể tự mở **Cài đặt** → **Thời gian & ngôn ngữ** → **Giọng nói** của Windows.
+2. Trong **Quản lý giọng nói**, bấm **Thêm giọng nói**.
+3. Tích chọn ngôn ngữ muốn thêm rồi bấm **Thêm**. Windows sẽ tải xuống, có thể mất vài phút.
+4. Quay lại ứng dụng và bấm **Dò tìm lại**. Ngôn ngữ mới sẽ xuất hiện trong **Ngôn ngữ đọc được hiện tại**.
+
+Nếu ngôn ngữ vẫn không xuất hiện sau khi bấm **Dò tìm lại**, hãy khởi động lại Stream Toolkit. Nếu vẫn không có, hãy thêm ngôn ngữ đó trong **Cài đặt** → **Thời gian & ngôn ngữ** → **Ngôn ngữ & khu vực** → **Thêm ngôn ngữ**, đảm bảo đã tích chọn **Chuyển văn bản thành giọng nói**, rồi thử lại.
+
+:::note
+- Thêm giọng nói cần kết nối internet và có thể yêu cầu quyền quản trị viên.
+- "Giọng nói tự nhiên" thêm trong cài đặt Trình tường thuật chỉ hoạt động trong Trình tường thuật, các ứng dụng khác không dùng được.
+- Một số ngôn ngữ chỉ có giọng nam. Khi đó giọng nam sẽ được dùng.
+:::
+
+:::info Phiên bản dùng thử
+Đọc bằng giọng nói chỉ có ở phiên bản chính thức.
+:::
+
 ## Thẻ Giao diện
 
 ### Xem trước

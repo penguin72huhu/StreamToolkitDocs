@@ -53,6 +53,47 @@ Aby połączyć PayPal, Stripe, O'Pay lub ECPay, zobacz [PayPal](../payments/pay
 | **Automatycznie przelicz na własną walutę** | Domyślnie włączone. Pokazuje kwotę przeliczoną na **Waluta wsparć** ustawioną na stronie Ustawienia. |
 | **Czas wyświetlania** | Jak długo każde powiadomienie pozostaje na ekranie, w sekundach. Domyślnie: 6. |
 
+### Odczytywanie głosowe
+
+Zaznacz **Odczytuj wiadomości ze wsparcia**, a powiadomienie w OBS odczyta na głos wiadomość wspierającego, używając głosów wbudowanych w Windows. W aplikacji nie trzeba niczego instalować. Wiadomości są odczytywane w dźwięku samego powiadomienia, więc **Kontroluj dźwięk przez OBS** dotyczy także ich.
+
+| Pole | Opis |
+|------|------|
+| **Integracja platformy** | Z których platform wsparcia są odczytywane. |
+| **Odczytywany tekst** | Co jest odczytywane. `{name}` = nazwa wspierającego, `{amount}` = kwota, `{message}` = wiadomość. Zostaw puste, aby użyć domyślnego. |
+| **Gdy brak wiadomości** | **Tylko imię i kwota** lub **Nie odczytuj**. |
+| **Minimalna kwota** | Wsparcia poniżej tej kwoty (w Twojej walucie) nie są odczytywane. 0 = odczytuj wszystkie. |
+| **Odczytuj maksymalnie** | Długie wiadomości są przycinane do tej liczby znaków. Linki i emoji nigdy nie są odczytywane. |
+| **Zablokowane słowa** | Jedno słowo w wierszu. Gdy nazwa lub wiadomość zawiera któreś z nich: **Pomiń całość** lub **Pomiń tylko to słowo**. |
+| **Głos** | Języki, które można teraz czytać, i który głos Windows czyta każdy z nich (**Automatycznie** wybiera głos żeński, jeśli jest). **Szybkość**, **Wysokość** i **Głośność** dotyczą wszystkich. |
+| **Podgląd** | Wpisz testową nazwę i wiadomość, a następnie kliknij **▶ Odtwórz**, aby posłuchać. Nic nie jest wysyłane do OBS. |
+| **Skrót pomijania mowy** | Zatrzymuje odtwarzaną mowę. **Pomiń bieżącą mowę** robi to samo jednym kliknięciem. |
+
+Każda część zdania jest czytana we własnym języku: odczytywany tekst w języku aplikacji, a nazwa i wiadomość wspierającego w języku, w którym zostały napisane.
+
+:::warning Odczytywane są tylko zainstalowane języki
+Można odczytywać tylko języki, które mają zainstalowany głos w Windows. Są one wymienione w **Języki, które można teraz czytać**. Wiadomość w innym języku jest pomijana (reszta zdania jest nadal odczytywana). Aby odczytywać więcej języków, dodaj ich głosy w Windows, patrz niżej.
+:::
+
+### Dodawanie języków głosu w Windows {#windows-voices}
+
+1. W aplikacji kliknij **Otwórz ustawienia mowy Windows** (pod **Głos**). Możesz też samodzielnie otworzyć w Windows **Ustawienia** → **Czas i język** → **Mowa**.
+2. W sekcji **Zarządzaj głosami** kliknij **Dodaj głosy**.
+3. Zaznacz wybrane języki i kliknij **Dodaj**. Windows je pobierze, co może potrwać kilka minut.
+4. Wróć do aplikacji i kliknij **Wykryj ponownie**. Nowe języki pojawią się w **Języki, które można teraz czytać**.
+
+Jeśli język nie pojawi się po kliknięciu **Wykryj ponownie**, uruchom ponownie Stream Toolkit. Jeśli nadal go nie ma, dodaj język w **Ustawienia** → **Czas i język** → **Język i region** → **Dodaj język**, upewnij się, że zaznaczona jest opcja **Zamiana tekstu na mowę**, i spróbuj ponownie.
+
+:::note
+- Dodawanie głosów wymaga połączenia z internetem i może wymagać uprawnień administratora.
+- „Naturalne głosy” dodane w ustawieniach Narratora działają tylko w Narratorze i nie mogą być używane przez inne aplikacje.
+- Niektóre języki mają tylko głos męski. Wtedy używany jest ten głos.
+:::
+
+:::info Wersja próbna
+Odczytywanie głosowe jest dostępne tylko w pełnej wersji.
+:::
+
 ## Karta Wygląd
 
 ### Podgląd

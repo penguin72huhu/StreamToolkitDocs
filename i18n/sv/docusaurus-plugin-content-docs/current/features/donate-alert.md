@@ -53,6 +53,47 @@ För att ansluta PayPal, Stripe, O'Pay eller ECPay, se [PayPal](../payments/payp
 | **Omvandla automatiskt till egen valuta** | På som standard. Visar beloppet omräknat till den **Donationsvaluta** som är angiven på sidan Inställningar. |
 | **Visningstid** | Hur länge varje avisering visas på skärmen, i sekunder. Standard: 6. |
 
+### Uppläsning
+
+Markera **Läs upp donationsmeddelanden** så läser aviseringen i OBS upp donatorns meddelande med rösterna som finns inbyggda i Windows. Du behöver inte installera något i appen. Meddelandena läses upp i aviseringens eget ljud, så **Styr ljud via OBS** gäller även för dem.
+
+| Fält | Beskrivning |
+|------|-------------|
+| **Anslut plattform** | Vilka plattformars donationer som läses upp. |
+| **Uppläst text** | Det som läses upp. `{name}` = donatorns namn, `{amount}` = belopp, `{message}` = meddelande. Lämna tomt för standardtexten. |
+| **Utan meddelande** | **Bara namn och belopp** eller **Läs inte upp**. |
+| **Minsta belopp** | Donationer under detta belopp (i din egen valuta) läses inte upp. 0 = läs upp alla. |
+| **Läs högst** | Långa meddelanden kortas till så här många tecken. Länkar och emojier läses aldrig upp. |
+| **Blockerade ord** | Ett ord per rad. När namnet eller meddelandet innehåller något av dem: **Hoppa över allt** eller **Hoppa bara över ordet**. |
+| **Röst** | De språk som kan läsas nu och vilken Windows-röst som läser varje språk (**Automatiskt** föredrar en kvinnlig röst). **Hastighet**, **Tonhöjd** och **Volym** gäller för alla. |
+| **Förhandslyssna** | Skriv ett testnamn och ett testmeddelande och klicka på **▶ Spela** för att lyssna. Inget skickas till OBS. |
+| **Kortkommando för att hoppa över** | Stoppar uppläsningen som pågår. **Hoppa över pågående uppläsning** gör samma sak med ett klick. |
+
+Varje del av meningen läses på sitt eget språk: den upplästa texten på appens språk, och donatorns namn och meddelande på det språk de är skrivna på.
+
+:::warning Bara installerade språk läses upp
+Bara språk som har en röst installerad i Windows kan läsas upp. De visas under **Språk som kan läsas nu**. Ett meddelande på ett annat språk hoppas över (resten av meningen läses ändå). Om du vill läsa fler språk lägger du till deras röster i Windows, se nedan.
+:::
+
+### Lägga till röstspråk i Windows {#windows-voices}
+
+1. Klicka på **Öppna Windows talinställningar** i appen (under **Röst**). Du kan också själv öppna **Inställningar** → **Tid och språk** → **Tal** i Windows.
+2. Klicka på **Lägg till röster** under **Hantera röster**.
+3. Markera de språk du vill ha och klicka på **Lägg till**. Windows laddar ner dem, vilket kan ta några minuter.
+4. Gå tillbaka till appen och klicka på **Sök igen**. De nya språken visas under **Språk som kan läsas nu**.
+
+Om ett språk inte visas efter **Sök igen** startar du om Stream Toolkit. Om det fortfarande inte visas lägger du till språket under **Inställningar** → **Tid och språk** → **Språk och region** → **Lägg till ett språk**, kontrollerar att **Text till tal** är markerat och försöker igen.
+
+:::note
+- Att lägga till röster kräver internetanslutning och kan kräva administratörsbehörighet.
+- De "naturliga röster" du lägger till i inställningarna för Skärmläsaren fungerar bara i Skärmläsaren och kan inte användas av andra appar.
+- Vissa språk har bara en manlig röst. Då används den rösten.
+:::
+
+:::info Testversion
+Uppläsning finns bara i fullversionen.
+:::
+
 ## Fliken Utseende
 
 ### Förhandsvisning

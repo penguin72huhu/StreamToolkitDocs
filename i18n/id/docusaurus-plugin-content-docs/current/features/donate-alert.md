@@ -53,6 +53,47 @@ Untuk menghubungkan PayPal, Stripe, O'Pay, atau ECPay, lihat [PayPal](../payment
 | **Konversi otomatis ke mata uang sendiri** | Aktif secara default. Menampilkan jumlah yang telah dikonversi ke **Mata uang donasi** yang diatur di halaman Pengaturan. |
 | **Durasi tampil** | Lama setiap notifikasi tampil di layar, dalam detik. Default: 6. |
 
+### Pembaca teks
+
+Centang **Bacakan pesan donasi** dan notifikasi di OBS akan membacakan pesan donatur dengan suara bawaan Windows. Tidak ada yang perlu dipasang di aplikasi. Pesan dibacakan lewat audio notifikasi itu sendiri, jadi **Kontrol Audio via OBS** juga berlaku untuknya.
+
+| Kolom | Keterangan |
+|-------|------------|
+| **Platform integrasi** | Donasi dari platform mana yang dibacakan. |
+| **Kalimat yang dibacakan** | Apa yang dibacakan. `{name}` = nama donatur, `{amount}` = jumlah, `{message}` = pesan. Kosongkan untuk memakai bawaan. |
+| **Jika tidak ada pesan** | **Baca nama dan jumlah saja** atau **Jangan dibaca**. |
+| **Jumlah minimum** | Donasi di bawah jumlah ini (dalam mata uang Anda sendiri) tidak dibacakan. 0 = bacakan semua. |
+| **Baca paling banyak** | Pesan panjang dipotong sampai jumlah karakter ini. Tautan dan emoji tidak pernah dibacakan. |
+| **Kata terlarang** | Satu kata per baris. Jika nama atau pesan mengandung salah satunya: **Lewati semuanya** atau **Lewati kata itu saja**. |
+| **Suara** | Bahasa yang bisa dibacakan sekarang, dan suara Windows mana yang membacakan tiap bahasa (**Otomatis** mengutamakan suara perempuan). **Kecepatan**, **Nada**, dan **Volume** berlaku untuk semuanya. |
+| **Pratinjau** | Masukkan nama dan pesan uji, lalu klik **▶ Putar** untuk mendengarnya. Tidak ada yang dikirim ke OBS. |
+| **Pintasan lewati suara** | Menghentikan suara yang sedang diputar. **Lewati suara saat ini** melakukan hal yang sama dengan sekali klik. |
+
+Setiap bagian kalimat dibacakan dalam bahasanya sendiri: kalimat yang dibacakan dalam bahasa aplikasi, sedangkan nama dan pesan donatur dalam bahasa penulisannya.
+
+:::warning Hanya bahasa yang terpasang yang dibacakan
+Hanya bahasa yang punya suara terpasang di Windows yang bisa dibacakan. Bahasa tersebut tercantum di **Bahasa yang bisa dibacakan sekarang**. Pesan dalam bahasa lain dilewati (bagian kalimat lainnya tetap dibacakan). Untuk membacakan lebih banyak bahasa, tambahkan suaranya di Windows, lihat di bawah.
+:::
+
+### Menambahkan Bahasa Suara di Windows {#windows-voices}
+
+1. Di aplikasi, klik **Buka pengaturan ucapan Windows** (di bawah **Suara**). Anda juga bisa membuka sendiri **Pengaturan** → **Waktu & bahasa** → **Ucapan** di Windows.
+2. Di **Kelola suara**, klik **Tambahkan suara**.
+3. Centang bahasa yang diinginkan lalu klik **Tambahkan**. Windows akan mengunduhnya, yang bisa memakan waktu beberapa menit.
+4. Kembali ke aplikasi, klik **Deteksi ulang**. Bahasa baru akan muncul di **Bahasa yang bisa dibacakan sekarang**.
+
+Jika bahasa tidak muncul setelah **Deteksi ulang**, mulai ulang Stream Toolkit. Jika masih tidak muncul, tambahkan bahasa tersebut di **Pengaturan** → **Waktu & bahasa** → **Bahasa & wilayah** → **Tambahkan bahasa**, pastikan **Teks ke ucapan** tercentang, lalu coba lagi.
+
+:::note
+- Menambahkan suara memerlukan koneksi internet dan mungkin meminta izin administrator.
+- "Suara alami" yang ditambahkan di pengaturan Narator hanya berfungsi di Narator dan tidak bisa dipakai aplikasi lain.
+- Beberapa bahasa hanya punya suara laki-laki. Dalam hal itu, suara tersebut yang dipakai.
+:::
+
+:::info Versi Uji Coba
+Pembaca teks hanya tersedia di versi penuh.
+:::
+
 ## Tab Tampilan
 
 ### Pratinjau

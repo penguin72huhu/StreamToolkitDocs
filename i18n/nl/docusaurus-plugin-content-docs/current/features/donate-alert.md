@@ -53,6 +53,47 @@ Zie [PayPal](../payments/paypal), [Stripe](../payments/stripe), [O'Pay](../payme
 | **Automatisch omrekenen naar eigen valuta** | Standaard aan. Toont het bedrag omgerekend naar de **Donatievaluta** die is ingesteld op de pagina Instellingen. |
 | **Weergaveduur** | Hoe lang elke melding in beeld blijft, in seconden. Standaard: 6. |
 
+### Voorlezen
+
+Vink **Donatieberichten voorlezen** aan en de melding in OBS leest het bericht van de donateur voor met de ingebouwde stemmen van Windows. Je hoeft niets te installeren in de app. Berichten worden in het geluid van de melding zelf voorgelezen, dus **Audio bedienen via OBS** geldt ook voor ze.
+
+| Veld | Beschrijving |
+|------|--------------|
+| **Platform koppelen** | Van welke platforms donaties worden voorgelezen. |
+| **Uitgesproken tekst** | Wat er wordt voorgelezen. `{name}` = naam van de donateur, `{amount}` = bedrag, `{message}` = bericht. Laat leeg voor de standaardtekst. |
+| **Zonder bericht** | **Alleen naam en bedrag** of **Niet voorlezen**. |
+| **Minimumbedrag** | Donaties onder dit bedrag (in je eigen valuta) worden niet voorgelezen. 0 = alles voorlezen. |
+| **Maximaal voorlezen** | Lange berichten worden ingekort tot dit aantal tekens. Links en emoji worden nooit voorgelezen. |
+| **Geblokkeerde woorden** | Eén woord per regel. Als de naam of het bericht er een bevat: **Alles overslaan** of **Alleen dat woord overslaan**. |
+| **Stem** | De talen die nu voorgelezen kunnen worden, en welke Windows-stem elke taal voorleest (**Automatisch** kiest bij voorkeur een vrouwenstem). **Snelheid**, **Toonhoogte** en **Volume** gelden voor allemaal. |
+| **Voorbeeld** | Vul een testnaam en testbericht in en klik op **▶ Afspelen** om het te horen. Er wordt niets naar OBS gestuurd. |
+| **Sneltoets voorlezen overslaan** | Stopt het voorlezen dat bezig is. **Huidige voorlezing overslaan** doet hetzelfde met een klik. |
+
+Elk deel van de zin wordt in zijn eigen taal voorgelezen: de uitgesproken tekst in de taal van de app, en de naam en het bericht van de donateur in de taal waarin ze geschreven zijn.
+
+:::warning Alleen geïnstalleerde talen worden voorgelezen
+Alleen talen waarvoor een stem in Windows is geïnstalleerd, kunnen worden voorgelezen. Ze staan onder **Talen die nu voorgelezen kunnen worden**. Een bericht in een andere taal wordt overgeslagen (de rest van de zin wordt wel voorgelezen). Wil je meer talen laten voorlezen, voeg dan hun stemmen toe in Windows, zie hieronder.
+:::
+
+### Spraaktalen toevoegen in Windows {#windows-voices}
+
+1. Klik in de app op **Spraakinstellingen van Windows openen** (onder **Stem**). Je kunt ook zelf in Windows **Instellingen** → **Tijd en taal** → **Spraak** openen.
+2. Klik onder **Stemmen beheren** op **Stemmen toevoegen**.
+3. Vink de gewenste talen aan en klik op **Toevoegen**. Windows downloadt ze, wat een paar minuten kan duren.
+4. Klik terug in de app op **Opnieuw detecteren**. De nieuwe talen verschijnen onder **Talen die nu voorgelezen kunnen worden**.
+
+Verschijnt een taal niet na **Opnieuw detecteren**, start Stream Toolkit dan opnieuw. Verschijnt hij dan nog steeds niet, voeg de taal toe via **Instellingen** → **Tijd en taal** → **Taal en regio** → **Een taal toevoegen**, controleer of **Tekst-naar-spraak** is aangevinkt en probeer het opnieuw.
+
+:::note
+- Voor het toevoegen van stemmen is een internetverbinding nodig, en mogelijk wordt om beheerdersrechten gevraagd.
+- De "natuurlijke stemmen" die je toevoegt in de instellingen van Verteller werken alleen in Verteller en kunnen niet door andere apps worden gebruikt.
+- Sommige talen hebben alleen een mannenstem. Dan wordt die stem gebruikt.
+:::
+
+:::info Proefversie
+Voorlezen is alleen beschikbaar in de volledige versie.
+:::
+
 ## Tabblad Weergave
 
 ### Voorbeeld

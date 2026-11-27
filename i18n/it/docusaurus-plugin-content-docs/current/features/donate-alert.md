@@ -53,6 +53,47 @@ Per collegare PayPal, Stripe, O'Pay o ECPay, vedi [PayPal](../payments/paypal), 
 | **Converti automaticamente nella tua valuta** | Attivo per impostazione predefinita. Mostra l'importo convertito nella **Valuta delle donazioni** impostata nella pagina Impostazioni. |
 | **Durata di visualizzazione** | Per quanto tempo ogni avviso resta sullo schermo, in secondi. Predefinito: 6. |
 
+### Sintesi vocale
+
+Seleziona **Leggi ad alta voce i messaggi delle donazioni** e l'avviso in OBS leggerà ad alta voce il messaggio del donatore con le voci integrate di Windows. Non serve installare nulla nell'app. I messaggi vengono letti nell'audio dell'avviso stesso, quindi **Controlla audio tramite OBS** vale anche per loro.
+
+| Campo | Descrizione |
+|-------|-------------|
+| **Piattaforme collegate** | Di quali piattaforme vengono lette le donazioni. |
+| **Frase letta** | Cosa viene letto. `{name}` = nome del donatore, `{amount}` = importo, `{message}` = messaggio. Lascia vuoto per usare quella predefinita. |
+| **Senza messaggio** | **Solo nome e importo** o **Non leggere**. |
+| **Importo minimo** | Le donazioni sotto questo importo (nella tua valuta) non vengono lette. 0 = leggi tutte. |
+| **Leggi al massimo** | I messaggi lunghi vengono tagliati a questo numero di caratteri. Link ed emoji non vengono mai letti. |
+| **Parole bloccate** | Una parola per riga. Se il nome o il messaggio ne contiene una: **Salta tutto** o **Salta solo la parola**. |
+| **Voce** | Le lingue che possono essere lette ora e quale voce di Windows legge ciascuna (**Automatico** preferisce una voce femminile). **Velocità**, **Tono** e **Volume** valgono per tutte. |
+| **Anteprima** | Inserisci un nome e un messaggio di prova e fai clic su **▶ Ascolta** per sentirlo. Non viene inviato nulla a OBS. |
+| **Scorciatoia salta voce** | Interrompe la lettura in corso. **Salta voce attuale** fa lo stesso con un clic. |
+
+Ogni parte della frase viene letta nella propria lingua: la frase letta nella lingua dell'app, il nome e il messaggio del donatore nella lingua in cui sono scritti.
+
+:::warning Vengono lette solo le lingue installate
+Si possono leggere solo le lingue che hanno una voce installata in Windows. Sono elencate in **Lingue che può leggere ora**. Un messaggio in qualsiasi altra lingua viene saltato (il resto della frase viene comunque letto). Per leggere più lingue, aggiungi le loro voci in Windows, vedi sotto.
+:::
+
+### Aggiungere lingue vocali in Windows {#windows-voices}
+
+1. Nell'app, fai clic su **Apri le impostazioni vocali di Windows** (sotto **Voce**). Puoi anche aprire tu stesso **Impostazioni** → **Data/ora e lingua** → **Voce** di Windows.
+2. In **Gestisci voci**, fai clic su **Aggiungi voci**.
+3. Seleziona le lingue che vuoi e fai clic su **Aggiungi**. Windows le scarica, il che può richiedere qualche minuto.
+4. Tornato nell'app, fai clic su **Rileva di nuovo**. Le nuove lingue compaiono in **Lingue che può leggere ora**.
+
+Se una lingua non compare dopo **Rileva di nuovo**, riavvia Stream Toolkit. Se ancora non compare, aggiungi la lingua in **Impostazioni** → **Data/ora e lingua** → **Lingua e area geografica** → **Aggiungi una lingua**, verifica che **Sintesi vocale** sia selezionata e riprova.
+
+:::note
+- Per aggiungere voci serve una connessione Internet e potrebbero essere richiesti i permessi di amministratore.
+- Le "voci naturali" aggiunte nelle impostazioni dell'Assistente vocale funzionano solo nell'Assistente vocale e non possono essere usate da altre app.
+- Alcune lingue hanno solo una voce maschile. In quel caso viene usata quella voce.
+:::
+
+:::info Versione di prova
+La sintesi vocale è disponibile solo nella versione completa.
+:::
+
 ## Scheda Aspetto
 
 ### Anteprima

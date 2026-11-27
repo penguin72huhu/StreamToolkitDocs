@@ -53,6 +53,47 @@ PayPal, Stripe, O'Pay veya ECPay'i bağlamak için bkz. [PayPal](../payments/pay
 | **Kendi para birimine otomatik çevir** | Varsayılan olarak açık. Tutarı, Ayarlar sayfasında belirlenen **Bağış para birimi**'ne çevrilmiş olarak gösterir. |
 | **Görüntüleme süresi** | Her bildirimin ekranda kalma süresi, saniye cinsinden. Varsayılan: 6. |
 
+### Sesli okuma
+
+**Bağış mesajlarını sesli oku** seçeneğini işaretleyin; OBS'teki bildirim, bağışçının mesajını Windows'un yerleşik sesleriyle sesli okur. Uygulamaya ayrıca bir şey yüklemeniz gerekmez. Mesajlar bildirimin kendi sesiyle okunur, bu yüzden **Sesi OBS üzerinden kontrol et** onlar için de geçerlidir.
+
+| Alan | Açıklama |
+|------|----------|
+| **Entegrasyon platformu** | Hangi platformlardan gelen bağışların okunacağı. |
+| **Okunacak metin** | Okunan içerik. `{name}` = bağışçı adı, `{amount}` = tutar, `{message}` = mesaj. Varsayılanı kullanmak için boş bırakın. |
+| **Mesaj yoksa** | **Yalnızca ad ve tutar** veya **Okuma**. |
+| **Asgari tutar** | Bu tutarın (kendi para biriminizle) altındaki bağışlar okunmaz. 0 = hepsini oku. |
+| **En fazla oku** | Uzun mesajlar bu karakter sayısında kesilir. Bağlantılar ve emojiler hiçbir zaman okunmaz. |
+| **Engellenen kelimeler** | Her satıra bir kelime. Ad veya mesaj bunlardan birini içerirse: **Tamamını atla** veya **Yalnızca kelimeyi atla**. |
+| **Ses** | Şu an okunabilen diller ve her birini hangi Windows sesinin okuyacağı (**Otomatik** kadın sesini tercih eder). **Hız**, **Perde** ve **Ses düzeyi** hepsine uygulanır. |
+| **Önizleme** | Bir test adı ve mesajı girip **▶ Dinle** düğmesine tıklayarak dinleyin. OBS'e hiçbir şey gönderilmez. |
+| **Sesi atlama kısayolu** | Çalmakta olan okumayı durdurur. **Mevcut sesi atla** tek tıkla aynı işi yapar. |
+
+Cümlenin her bölümü kendi dilinde okunur: okunacak metin uygulamanın dilinde, bağışçının adı ve mesajı ise yazıldıkları dilde.
+
+:::warning Yalnızca yüklü diller okunur
+Yalnızca Windows'ta sesi yüklü olan diller okunabilir. Bunlar **Şu an okunabilen diller** altında listelenir. Başka bir dildeki mesaj atlanır (cümlenin geri kalanı yine okunur). Daha fazla dil okutmak için aşağıda anlatıldığı gibi Windows'ta seslerini ekleyin.
+:::
+
+### Windows'ta Ses Dili Ekleme {#windows-voices}
+
+1. Uygulamada **Windows konuşma ayarlarını aç** düğmesine tıklayın (**Ses** altında). Windows'ta **Ayarlar** → **Saat ve dil** → **Konuşma** sayfasını kendiniz de açabilirsiniz.
+2. **Sesleri yönet** altında **Ses ekle** düğmesine tıklayın.
+3. İstediğiniz dilleri işaretleyip **Ekle** düğmesine tıklayın. Windows bunları indirir, bu birkaç dakika sürebilir.
+4. Uygulamaya dönüp **Yeniden algıla** düğmesine tıklayın. Yeni diller **Şu an okunabilen diller** altında görünür.
+
+Bir dil **Yeniden algıla** sonrasında görünmezse Stream Toolkit'i yeniden başlatın. Hâlâ görünmüyorsa dili **Ayarlar** → **Saat ve dil** → **Dil ve bölge** → **Dil ekle** üzerinden ekleyin, **Metin okuma** seçeneğinin işaretli olduğundan emin olun ve tekrar deneyin.
+
+:::note
+- Ses eklemek internet bağlantısı gerektirir ve yönetici izni isteyebilir.
+- Ekran Okuyucusu ayarlarında eklediğiniz "doğal sesler" yalnızca Ekran Okuyucusu'nda çalışır, diğer uygulamalar bunları kullanamaz.
+- Bazı dillerde yalnızca erkek sesi vardır. Bu durumda o ses kullanılır.
+:::
+
+:::info Deneme Sürümü
+Sesli okuma yalnızca tam sürümde kullanılabilir.
+:::
+
 ## Görünüm Sekmesi
 
 ### Önizleme

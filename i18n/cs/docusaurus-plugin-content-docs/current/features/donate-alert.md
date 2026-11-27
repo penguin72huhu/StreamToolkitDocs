@@ -53,6 +53,47 @@ Připojení PayPal, Stripe, O'Pay nebo ECPay viz [PayPal](../payments/paypal), [
 | **Automaticky přepočítat na vlastní měnu** | Ve výchozím stavu zapnuto. Zobrazuje částku převedenou na **Měna příspěvků** nastavenou na stránce Nastavení. |
 | **Doba zobrazení** | Jak dlouho zůstává každé upozornění na obrazovce, v sekundách. Výchozí: 6. |
 
+### Hlasové čtení
+
+Zaškrtněte **Číst zprávy u darů nahlas** a upozornění v OBS přečte zprávu dárce nahlas pomocí hlasů vestavěných ve Windows. V aplikaci není třeba nic instalovat. Zprávy se čtou ve zvuku samotného upozornění, takže **Ovládat zvuk přes OBS** platí i pro ně.
+
+| Pole | Popis |
+|------|-------|
+| **Napojené platformy** | Z kterých platforem se dary čtou nahlas. |
+| **Čtený text** | Co se čte. `{name}` = jméno dárce, `{amount}` = částka, `{message}` = zpráva. Ponechte prázdné pro výchozí text. |
+| **Bez zprávy** | **Jen jméno a částku** nebo **Nečíst**. |
+| **Minimální částka** | Dary pod touto částkou (ve vaší vlastní měně) se nečtou. 0 = číst vše. |
+| **Číst nejvýše** | Dlouhé zprávy se zkrátí na tento počet znaků. Odkazy a emoji se nikdy nečtou. |
+| **Zakázaná slova** | Jedno slovo na řádek. Když jméno nebo zpráva některé obsahuje: **Přeskočit celé** nebo **Přeskočit jen slovo**. |
+| **Hlas** | Jazyky, které teď lze číst, a který hlas Windows čte každý z nich (**Automaticky** dává přednost ženskému hlasu). **Rychlost**, **Výška** a **Hlasitost** platí pro všechny. |
+| **Ukázka** | Zadejte testovací jméno a zprávu a klikněte na **▶ Přehrát**, abyste si je poslechli. Do OBS se nic neodešle. |
+| **Zkratka pro přeskočení** | Zastaví právě přehrávané čtení. **Přeskočit aktuální čtení** udělá totéž kliknutím. |
+
+Každá část věty se čte ve svém vlastním jazyce: čtený text v jazyce aplikace, jméno a zpráva dárce v jazyce, ve kterém jsou napsané.
+
+:::warning Čtou se jen nainstalované jazyky
+Číst lze jen jazyky, které mají ve Windows nainstalovaný hlas. Jsou uvedeny v části **Jazyky, které nyní umí číst**. Zpráva v jiném jazyce se přeskočí (zbytek věty se přesto přečte). Chcete-li číst více jazyků, přidejte jejich hlasy ve Windows, viz níže.
+:::
+
+### Přidání jazyků hlasu ve Windows {#windows-voices}
+
+1. V aplikaci klikněte na **Otevřít nastavení řeči Windows** (pod **Hlas**). Můžete také sami otevřít ve Windows **Nastavení** → **Čas a jazyk** → **Řeč**.
+2. V části **Spravovat hlasy** klikněte na **Přidat hlasy**.
+3. Zaškrtněte požadované jazyky a klikněte na **Přidat**. Windows je stáhne, což může trvat několik minut.
+4. Vraťte se do aplikace a klikněte na **Znovu zjistit**. Nové jazyky se zobrazí v části **Jazyky, které nyní umí číst**.
+
+Pokud se jazyk po **Znovu zjistit** nezobrazí, restartujte Stream Toolkit. Pokud se stále nezobrazí, přidejte jazyk v **Nastavení** → **Čas a jazyk** → **Jazyk a oblast** → **Přidat jazyk**, ujistěte se, že je zaškrtnutý **Převod textu na řeč**, a zkuste to znovu.
+
+:::note
+- Přidání hlasů vyžaduje připojení k internetu a může vyžadovat oprávnění správce.
+- „Přirozené hlasy“ přidané v nastavení Předčítání fungují jen v Předčítání a jiné aplikace je používat nemohou.
+- Některé jazyky mají jen mužský hlas. Pak se použije tento hlas.
+:::
+
+:::info Zkušební verze
+Hlasové čtení je k dispozici pouze v plné verzi.
+:::
+
 ## Karta Vzhled
 
 ### Náhled

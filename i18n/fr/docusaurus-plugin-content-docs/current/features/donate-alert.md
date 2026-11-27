@@ -53,6 +53,47 @@ Pour connecter PayPal, Stripe, O'Pay ou ECPay, voir [PayPal](../payments/paypal)
 | **Convertir automatiquement dans votre devise** | Activé par défaut. Affiche le montant converti dans la **Devise des dons** définie dans la page Réglages. |
 | **Durée d'affichage** | Durée d'affichage de chaque alerte à l'écran, en secondes. Par défaut : 6. |
 
+### Synthèse vocale
+
+Cochez **Lire les messages de dons à voix haute** et l'alerte dans OBS lit à voix haute le message du donateur avec les voix intégrées à Windows. Rien à installer dans l'application. Les messages sont lus dans l'audio de l'alerte elle-même, donc **Contrôler l'audio via OBS** s'applique aussi à eux.
+
+| Champ | Description |
+|-------|-------------|
+| **Plateforme d'intégration** | Les plateformes dont les dons sont lus à voix haute. |
+| **Phrase lue** | Ce qui est lu. `{name}` = nom du donateur, `{amount}` = montant, `{message}` = message. Laissez vide pour la phrase par défaut. |
+| **Sans message** | **Lire seulement le nom et le montant** ou **Ne pas lire**. |
+| **Montant minimum** | Les dons inférieurs à ce montant (dans votre propre devise) ne sont pas lus. 0 = tout lire. |
+| **Lire au maximum** | Les messages longs sont coupés à ce nombre de caractères. Les liens et les emojis ne sont jamais lus. |
+| **Mots bloqués** | Un mot par ligne. Si le nom ou le message en contient un : **Tout ignorer** ou **Ignorer seulement ce mot**. |
+| **Voix** | Les langues qui peuvent être lues actuellement, et la voix Windows qui lit chacune d'elles (**Auto** privilégie une voix féminine). **Vitesse**, **Hauteur** et **Volume** s'appliquent à toutes. |
+| **Aperçu** | Saisissez un nom et un message de test, puis cliquez sur **▶ Écouter** pour l'entendre. Rien n'est envoyé à OBS. |
+| **Raccourci pour passer la voix** | Arrête la lecture en cours. **Passer la voix en cours** fait la même chose d'un clic. |
+
+Chaque partie de la phrase est lue dans sa propre langue : la phrase lue dans la langue de l'application, le nom et le message du donateur dans la langue où ils sont écrits.
+
+:::warning Seules les langues installées sont lues
+Seules les langues qui ont une voix installée dans Windows peuvent être lues. Elles sont listées sous **Langues lues actuellement**. Un message dans une autre langue est ignoré (le reste de la phrase est quand même lu). Pour lire plus de langues, ajoutez leurs voix dans Windows, voir ci-dessous.
+:::
+
+### Ajouter des langues de voix dans Windows {#windows-voices}
+
+1. Dans l'application, cliquez sur **Ouvrir les paramètres vocaux de Windows** (sous **Voix**). Vous pouvez aussi ouvrir vous-même **Paramètres** → **Heure et langue** → **Voix** dans Windows.
+2. Sous **Gérer les voix**, cliquez sur **Ajouter des voix**.
+3. Cochez les langues voulues et cliquez sur **Ajouter**. Windows les télécharge, ce qui peut prendre quelques minutes.
+4. De retour dans l'application, cliquez sur **Détecter à nouveau**. Les nouvelles langues apparaissent sous **Langues lues actuellement**.
+
+Si une langue n'apparaît pas après **Détecter à nouveau**, redémarrez Stream Toolkit. Si elle n'apparaît toujours pas, ajoutez la langue dans **Paramètres** → **Heure et langue** → **Langue et région** → **Ajouter une langue**, vérifiez que **Synthèse vocale** est cochée, puis réessayez.
+
+:::note
+- L'ajout de voix nécessite une connexion Internet et peut demander des droits d'administrateur.
+- Les « voix naturelles » ajoutées dans les paramètres du Narrateur ne fonctionnent que dans le Narrateur et ne peuvent pas être utilisées par d'autres applications.
+- Certaines langues n'ont qu'une voix masculine. Cette voix est alors utilisée.
+:::
+
+:::info Version d'essai
+La synthèse vocale n'est disponible que dans la version complète.
+:::
+
 ## Onglet Apparence
 
 ### Aperçu

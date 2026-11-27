@@ -53,6 +53,47 @@ Zum Verbinden von PayPal, Stripe, O'Pay oder ECPay siehe [PayPal](../payments/pa
 | **Automatisch in eigene Währung umrechnen** | Standardmäßig an. Zeigt den Betrag umgerechnet in die auf der Einstellungsseite festgelegte **Spendenwährung** an. |
 | **Anzeigedauer** | Wie lange jede Benachrichtigung auf dem Bildschirm bleibt, in Sekunden. Standard: 6. |
 
+### Sprachausgabe
+
+Aktiviere **Spendennachrichten vorlesen**, dann liest die Benachrichtigung in OBS die Nachricht des Spenders mit den integrierten Windows-Stimmen vor. In der App musst du nichts installieren. Die Nachrichten laufen über den Ton der Benachrichtigung, daher gilt **Audio über OBS steuern** auch für sie.
+
+| Feld | Beschreibung |
+|------|--------------|
+| **Plattform anbinden** | Von welchen Plattformen Spenden vorgelesen werden. |
+| **Gesprochener Text** | Was vorgelesen wird. `{name}` = Name des Spenders, `{amount}` = Betrag, `{message}` = Nachricht. Leer lassen für den Standard. |
+| **Ohne Nachricht** | **Nur Name und Betrag** oder **Nicht vorlesen**. |
+| **Mindestbetrag** | Spenden unter diesem Betrag (in deiner eigenen Währung) werden nicht vorgelesen. 0 = alle vorlesen. |
+| **Höchstens vorlesen** | Lange Nachrichten werden auf diese Zeichenzahl gekürzt. Links und Emojis werden nie vorgelesen. |
+| **Gesperrte Wörter** | Ein Wort pro Zeile. Wenn der Name oder die Nachricht eines davon enthält: **Ganz überspringen** oder **Nur das Wort weglassen**. |
+| **Stimme** | Die Sprachen, die gerade vorgelesen werden können, und welche Windows-Stimme jede davon liest (**Automatisch** bevorzugt eine weibliche Stimme). **Tempo**, **Tonhöhe** und **Lautstärke** gelten für alle. |
+| **Vorschau** | Gib einen Testnamen und eine Testnachricht ein und klicke auf **▶ Abspielen**, um sie anzuhören. Es wird nichts an OBS gesendet. |
+| **Tastenkürzel: Vorlesen überspringen** | Stoppt das laufende Vorlesen. **Aktuelles Vorlesen überspringen** macht dasselbe per Klick. |
+
+Jeder Teil des Satzes wird in seiner eigenen Sprache gelesen: der gesprochene Text in der Sprache der App, Name und Nachricht des Spenders in der Sprache, in der sie geschrieben sind.
+
+:::warning Nur installierte Sprachen werden vorgelesen
+Vorgelesen werden nur Sprachen, für die in Windows eine Stimme installiert ist. Sie stehen unter **Sprachen, die vorgelesen werden können**. Eine Nachricht in einer anderen Sprache wird übersprungen (der Rest des Satzes wird trotzdem gelesen). Für mehr Sprachen füge ihre Stimmen in Windows hinzu, siehe unten.
+:::
+
+### Sprachen für die Sprachausgabe in Windows hinzufügen {#windows-voices}
+
+1. Klicke in der App auf **Windows-Spracheinstellungen öffnen** (unter **Stimme**). Du kannst in Windows auch selbst **Einstellungen** → **Zeit und Sprache** → **Spracherkennung** öffnen.
+2. Klicke unter **Stimmen verwalten** auf **Stimmen hinzufügen**.
+3. Wähle die gewünschten Sprachen aus und klicke auf **Hinzufügen**. Windows lädt sie herunter, das kann ein paar Minuten dauern.
+4. Klicke zurück in der App auf **Erneut erkennen**. Die neuen Sprachen erscheinen unter **Sprachen, die vorgelesen werden können**.
+
+Wenn eine Sprache nach **Erneut erkennen** nicht erscheint, starte Stream Toolkit neu. Wenn sie dann immer noch fehlt, füge die Sprache unter **Einstellungen** → **Zeit und Sprache** → **Sprache und Region** → **Sprache hinzufügen** hinzu, achte darauf, dass **Text-zu-Sprache** ausgewählt ist, und versuche es erneut.
+
+:::note
+- Zum Hinzufügen von Stimmen ist eine Internetverbindung nötig, eventuell werden Administratorrechte abgefragt.
+- Die „natürlichen Stimmen“, die du in den Einstellungen der Windows-Sprachausgabe (Narrator) hinzufügst, funktionieren nur dort und können von anderen Apps nicht genutzt werden.
+- Manche Sprachen haben nur eine männliche Stimme. Dann wird diese Stimme verwendet.
+:::
+
+:::info Testversion
+Die Sprachausgabe ist nur in der Vollversion verfügbar.
+:::
+
 ## Tab „Aussehen“
 
 ### Vorschau

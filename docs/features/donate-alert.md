@@ -53,6 +53,47 @@ To connect PayPal, Stripe, O'Pay or ECPay, see [PayPal](../payments/paypal), [St
 | **Auto-convert to my currency** | On by default. Shows the amount converted to the **Donation Currency** set on the Settings page. |
 | **Display Duration** | How long each alert stays on screen, in seconds. Default: 6. |
 
+### Text-to-Speech
+
+Tick **Read donation messages aloud** and the alert in OBS reads the donor's message out loud, using the voices built into Windows. There is nothing to install in the app. Messages are read in the alert's own audio, so **Control audio via OBS** applies to them too.
+
+| Field | Description |
+|-------|-------------|
+| **Integrated Platform** | Which platforms' donations are read aloud. |
+| **Spoken line** | What is read. `{name}` = donor name, `{amount}` = amount, `{message}` = message. Leave empty for the default. |
+| **When there is no message** | **Read name and amount only** or **Don't read**. |
+| **Minimum amount** | Donations below this amount (in your own currency) are not read. 0 = read all. |
+| **Read at most** | Long messages are cut to this many characters. Links and emoji are never read. |
+| **Blocked words** | One word per line. When the name or message contains one: **Skip the whole message** or **Skip just that word**. |
+| **Voice** | The languages that can be read now, and which Windows voice reads each one (**Auto** prefers a female voice). **Speed**, **Pitch** and **Volume** apply to all of them. |
+| **Preview** | Enter a test name and message and click **▶ Play** to hear it. Nothing is sent to OBS. |
+| **Skip speech hotkey** | Stops the speech that is playing. **Skip current speech** does the same with a click. |
+
+Each part of the line is read in its own language: the spoken line in the app's language, and the donor's name and message in the language they are written in.
+
+:::warning Only installed languages are read
+Only languages that have a voice installed in Windows can be read. They are listed under **Languages it can read now**. A message in any other language is skipped (the rest of the line is still read). To read more languages, add their voices in Windows, see below.
+:::
+
+### Adding Voice Languages in Windows {#windows-voices}
+
+1. In the app, click **Open Windows speech settings** (under **Voice**). You can also open Windows **Settings** → **Time & language** → **Speech** yourself.
+2. Under **Manage voices**, click **Add voices**.
+3. Tick the languages you want and click **Add**. Windows downloads them, which can take a few minutes.
+4. Back in the app, click **Detect again**. The new languages appear under **Languages it can read now**.
+
+If a language doesn't show up after **Detect again**, restart Stream Toolkit. If it still doesn't, add the language in **Settings** → **Time & language** → **Language & region** → **Add a language**, make sure **Text-to-speech** is ticked, then try again.
+
+:::note
+- Adding voices needs an internet connection and may ask for administrator permission.
+- The "natural voices" you add in Narrator settings only work in Narrator and can't be used by other apps.
+- Some languages only come with a male voice. Then that voice is used.
+:::
+
+:::info Trial Version
+Text-to-Speech is only available in the full version.
+:::
+
 ## Appearance Tab
 
 ### Preview
