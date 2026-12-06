@@ -136,7 +136,7 @@ Stream Toolkit biedt een **gratis proefversie** en een **volledige versie**. De 
     </tr>
     <tr>
       <td>Kijkerspunten</td>
-      <td className="trial-cell">Maar 1 spel tegelijk aan; de gokkast kan geen eigen afbeeldingen gebruiken; overlays tonen een watermerk</td>
+      <td className="trial-cell">Maar 1 spel tegelijk aan; de gokkast kan geen eigen afbeeldingen gebruiken; Maar 1 beloning; Wachtmuziek bij dobbelen: alleen ingebouwde nummers; Naam van de punten niet aan te passen (alleen standaardnaam); overlays tonen een watermerk</td>
       <td className="pro-cell"><span className="dot ok"></span> Geen limieten</td>
     </tr>
     <tr>

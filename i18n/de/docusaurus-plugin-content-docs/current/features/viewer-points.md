@@ -168,6 +168,9 @@ Alle drei lassen sich als [Themes](./themes) teilen und aus dem Workshop anwende
 :::info Testversion
 - Es kann nur ein Spiel gleichzeitig aktiv sein
 - Der Spielautomat kann keine eigenen Bilder verwenden (Symbole oder Automatenbild)
+- Nur 1 Belohnung
+- Wartemusik beim Würfeln: nur integrierte Titel
+- Punktename nicht änderbar (nur Standardname)
 - Kein eigenes CSS, und Themes können nicht angewendet werden
 - Die Overlays zeigen ein Wasserzeichen: bei den Check-in- und Spiel-Overlays, während etwas angezeigt wird, und bei Rangliste und Belohnungsliste alle paar Minuten
 

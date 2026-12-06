@@ -136,7 +136,7 @@ Stream Toolkit oferuje **bezpłatną wersję próbną** oraz **pełną wersję**
     </tr>
     <tr>
       <td>Punkty widzów</td>
-      <td className="trial-cell">Tylko 1 gra włączona naraz; w jednorękim bandycie nie można używać własnych obrazów; nakładki wyświetlają znak wodny</td>
+      <td className="trial-cell">Tylko 1 gra włączona naraz; w jednorękim bandycie nie można używać własnych obrazów; Tylko 1 nagroda; Muzyka oczekiwania w kościach: tylko wbudowane utwory; Nie można zmienić nazwy punktów (tylko domyślna); nakładki wyświetlają znak wodny</td>
       <td className="pro-cell"><span className="dot ok"></span> Bez ograniczeń</td>
     </tr>
     <tr>

@@ -168,6 +168,9 @@ Os três podem ser compartilhados como [temas](./themes) e aplicados pelo Worksh
 :::info Limites da versão de teste
 - Só um jogo pode ficar ativado por vez
 - O caça-níqueis não pode usar suas próprias imagens (símbolos ou imagem da máquina)
+- Só 1 recompensa
+- Música de espera dos dados: só faixas embutidas
+- O nome dos pontos não pode ser alterado (só o nome padrão)
 - Sem CSS personalizado, e não é possível aplicar temas
 - Os overlays mostram uma marca d'água: nos overlays de check-in e de jogos enquanto algo está aparecendo, e a cada poucos minutos no ranking e na lista de recompensas
 

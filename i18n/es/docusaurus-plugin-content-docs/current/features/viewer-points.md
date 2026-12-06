@@ -168,6 +168,9 @@ Las tres se pueden compartir como [temas](./themes) y aplicarse desde el Worksho
 :::info Límites de la versión de prueba
 - Solo se puede activar un juego a la vez
 - Las tragamonedas no pueden usar tus propias imágenes (símbolos ni imagen de la máquina)
+- Solo 1 recompensa
+- Música de espera de los dados: solo pistas integradas
+- No se puede cambiar el nombre de los puntos (solo el predeterminado)
 - Sin CSS personalizado, y no se pueden aplicar temas
 - Los overlays muestran una marca de agua: en los overlays de asistencia y de juegos mientras se muestra algo, y cada pocos minutos en la clasificación y en la lista de recompensas
 

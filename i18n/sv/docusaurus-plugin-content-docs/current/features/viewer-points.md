@@ -168,6 +168,9 @@ Alla tre kan delas som [teman](./themes) och tillämpas från Workshop. Spelen h
 :::info Testversion
 - Bara ett spel kan vara på åt gången
 - Enarmad bandit kan inte använda egna bilder (symboler eller maskinbild)
+- Bara 1 belöning
+- Väntemusik för tärningar: bara inbyggda spår
+- Poängnamnet kan inte ändras (bara standardnamnet)
 - Ingen anpassad CSS, och teman kan inte tillämpas
 - Overlayerna visar en vattenstämpel: på incheckning- och speloverlayerna medan något visas, och med några minuters mellanrum på topplistan och belöningslistan
 

@@ -136,7 +136,7 @@ Stream Toolkit erbjuder en **gratis testversion** och en **fullständig version*
     </tr>
     <tr>
       <td>Tittarpoäng</td>
-      <td className="trial-cell">Bara 1 spel på åt gången; enarmad bandit kan inte använda egna bilder; overlayerna visar en vattenstämpel</td>
+      <td className="trial-cell">Bara 1 spel på åt gången; enarmad bandit kan inte använda egna bilder; Bara 1 belöning; Väntemusik för tärningar: bara inbyggda spår; Poängnamnet kan inte ändras (bara standardnamnet); overlayerna visar en vattenstämpel</td>
       <td className="pro-cell"><span className="dot ok"></span> Inga begränsningar</td>
     </tr>
     <tr>

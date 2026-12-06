@@ -136,7 +136,7 @@ Stream Toolkit, **ücretsiz bir deneme sürümü** ve **tam sürüm** sunar. Den
     </tr>
     <tr>
       <td>İzleyici Puanları</td>
-      <td className="trial-cell">Aynı anda yalnızca 1 oyun açık olabilir; slot makinesinde kendi görselleriniz kullanılamaz; overlay'lerde filigran görünür</td>
+      <td className="trial-cell">Aynı anda yalnızca 1 oyun açık olabilir; slot makinesinde kendi görselleriniz kullanılamaz; Yalnızca 1 ödül; Zar bekleme müziği: yalnızca yerleşik parçalar; Puan adı değiştirilemez (yalnızca varsayılan ad); overlay'lerde filigran görünür</td>
       <td className="pro-cell"><span className="dot ok"></span> Sınırlama yok</td>
     </tr>
     <tr>

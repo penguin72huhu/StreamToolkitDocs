@@ -136,7 +136,7 @@ Stream Toolkit cung cấp **phiên bản dùng thử miễn phí** và **phiên 
     </tr>
     <tr>
       <td>Điểm người xem</td>
-      <td className="trial-cell">Chỉ bật được 1 trò chơi mỗi lúc; máy xèng không dùng được hình riêng; overlay có hình mờ</td>
+      <td className="trial-cell">Chỉ bật được 1 trò chơi mỗi lúc; máy xèng không dùng được hình riêng; Chỉ 1 phần thưởng; Nhạc chờ xúc xắc: chỉ dùng bài có sẵn; Không đổi được tên điểm (chỉ dùng tên mặc định); overlay có hình mờ</td>
       <td className="pro-cell"><span className="dot ok"></span> Không giới hạn</td>
     </tr>
     <tr>

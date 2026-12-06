@@ -136,7 +136,7 @@ Stream Toolkit ofrece una **versión de prueba gratuita** y una **versión compl
     </tr>
     <tr>
       <td>Puntos de espectadores</td>
-      <td className="trial-cell">Solo 1 juego activo a la vez; las tragaperras no pueden usar tus propias imágenes; los overlays muestran una marca de agua</td>
+      <td className="trial-cell">Solo 1 juego activo a la vez; las tragaperras no pueden usar tus propias imágenes; Solo 1 recompensa; Música de espera de los dados: solo pistas integradas; No se puede cambiar el nombre de los puntos (solo el predeterminado); los overlays muestran una marca de agua</td>
       <td className="pro-cell"><span className="dot ok"></span> Sin límites</td>
     </tr>
     <tr>

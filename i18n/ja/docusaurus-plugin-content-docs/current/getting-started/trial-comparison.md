@@ -136,7 +136,7 @@ Stream Toolkit には**無料試用版**と**製品版**があります。試用
     </tr>
     <tr>
       <td>視聴者ポイント</td>
-      <td className="trial-cell">同時にオンにできるゲームは 1 つのみ。スロットで自分の画像は使用不可。オーバーレイに透かしが表示されます</td>
+      <td className="trial-cell">同時にオンにできるゲームは 1 つのみ。スロットで自分の画像は使用不可。交換報酬は 1 つのみ。サイコロの待機音楽は内蔵曲のみ。ポイント名は変更不可（デフォルト名のみ）。オーバーレイに透かしが表示されます</td>
       <td className="pro-cell"><span className="dot ok"></span> 制限なし</td>
     </tr>
     <tr>

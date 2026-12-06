@@ -168,6 +168,9 @@ Yayındayken her N dakikada bir otomatik olarak bir tur açılır (varsayılan 3
 :::info Deneme Sürümü
 - Aynı anda yalnızca bir oyun açık olabilir
 - Slot makinesinde kendi görselleriniz kullanılamaz (semboller veya makine görseli)
+- Yalnızca 1 ödül
+- Zar bekleme müziği: yalnızca yerleşik parçalar
+- Puan adı değiştirilemez (yalnızca varsayılan ad)
 - Özel CSS yok ve temalar uygulanamaz
 - Overlay'lerde filigran görünür: yoklama ve oyun overlay'lerinde bir şey gösterilirken, sıralama ve ödül listesinde birkaç dakikada bir
 

@@ -136,7 +136,7 @@ Stream Toolkit offers a **free trial version** and a **full version**. The trial
     </tr>
     <tr>
       <td>Viewer Points</td>
-      <td className="trial-cell">Only 1 game on at a time; slots can't use your own pictures; overlays show a watermark</td>
+      <td className="trial-cell">Only 1 game on at a time; slots can't use your own pictures; Only 1 reward; Dice waiting music: built-in tracks only; Points name can't be changed (default name only); overlays show a watermark</td>
       <td className="pro-cell"><span className="dot ok"></span> No limits</td>
     </tr>
     <tr>

@@ -168,6 +168,9 @@ All three can be shared as [themes](./themes) and applied from the Workshop. Gam
 :::info Trial Version Limits
 - Only one game can be on at a time
 - Slots can't use your own pictures (symbols or machine image)
+- Only 1 reward
+- Dice waiting music: built-in tracks only
+- Points name can't be changed (default name only)
 - No custom CSS, and themes can't be applied
 - The overlays show a watermark: on the check-in and game overlays while something is showing, and every few minutes on the leaderboard and reward list
 

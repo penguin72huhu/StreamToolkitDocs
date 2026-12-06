@@ -168,6 +168,9 @@ Tutti e tre possono essere condivisi come [temi](./themes) e applicati dal Works
 :::info Limiti della versione di prova
 - Si può attivare un solo gioco alla volta
 - La slot machine non può usare immagini tue (simboli o immagine della slot)
+- Solo 1 ricompensa
+- Musica di attesa dei dadi: solo brani integrati
+- Il nome dei punti non si può cambiare (solo quello predefinito)
 - Niente CSS personalizzato, e non si possono applicare temi
 - Gli overlay mostrano una filigrana: negli overlay di presenze e giochi mentre è visibile qualcosa, e ogni pochi minuti nella classifica e nell'elenco premi
 

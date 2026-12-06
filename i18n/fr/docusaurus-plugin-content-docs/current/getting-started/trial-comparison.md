@@ -136,7 +136,7 @@ Stream Toolkit propose une **version d'essai gratuite** et une **version complè
     </tr>
     <tr>
       <td>Points des spectateurs</td>
-      <td className="trial-cell">Un seul jeu activé à la fois ; la machine à sous ne peut pas utiliser vos propres images ; les overlays affichent un filigrane</td>
+      <td className="trial-cell">Un seul jeu activé à la fois ; la machine à sous ne peut pas utiliser vos propres images ; Une seule récompense ; Musique d'attente des dés : pistes intégrées uniquement ; Le nom des points ne peut pas être modifié (nom par défaut uniquement) ; les overlays affichent un filigrane</td>
       <td className="pro-cell"><span className="dot ok"></span> Aucune limite</td>
     </tr>
     <tr>

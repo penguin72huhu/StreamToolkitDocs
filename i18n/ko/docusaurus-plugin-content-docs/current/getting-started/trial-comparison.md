@@ -136,7 +136,7 @@ Stream Toolkit은 **무료 체험판**과 **정식판**을 제공합니다. 체�
     </tr>
     <tr>
       <td>시청자 포인트</td>
-      <td className="trial-cell">한 번에 게임 1개만 켤 수 있음, 슬롯머신에 내 이미지 사용 불가, 오버레이에 워터마크 표시</td>
+      <td className="trial-cell">한 번에 게임 1개만 켤 수 있음, 슬롯머신에 내 이미지 사용 불가, 교환 보상은 1개만, 주사위 대기 음악은 내장 곡만, 포인트 이름 변경 불가(기본 이름만), 오버레이에 워터마크 표시</td>
       <td className="pro-cell"><span className="dot ok"></span> 제한 없음</td>
     </tr>
     <tr>

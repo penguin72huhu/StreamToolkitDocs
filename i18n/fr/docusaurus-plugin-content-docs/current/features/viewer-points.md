@@ -168,6 +168,9 @@ Les trois peuvent être partagés comme [thèmes](./themes) et appliqués depuis
 :::info Limites de la version d'essai
 - Un seul jeu peut être activé à la fois
 - La machine à sous ne peut pas utiliser vos propres images (symboles ou image de la machine)
+- Une seule récompense
+- Musique d'attente des dés : pistes intégrées uniquement
+- Le nom des points ne peut pas être modifié (nom par défaut uniquement)
 - Pas de CSS personnalisé, et les thèmes ne peuvent pas être appliqués
 - Les overlays affichent un filigrane : sur les overlays de présence et de jeux pendant qu'un élément est affiché, et toutes les quelques minutes sur le classement et la liste des récompenses
 

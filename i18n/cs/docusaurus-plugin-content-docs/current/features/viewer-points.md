@@ -168,6 +168,9 @@ Všechny tři lze sdílet jako [motivy](./themes) a používat ze Steam Workshop
 :::info Zkušební verze
 - Zapnutá může být jen jedna hra najednou
 - Automat nemůže používat vlastní obrázky (symboly ani obrázek automatu)
+- Jen 1 odměna
+- Hudba při čekání na kostky: jen vestavěné skladby
+- Název bodů nelze změnit (jen výchozí název)
 - Žádné vlastní CSS a motivy nelze použít
 - Overlaye zobrazují vodoznak: u overlayů docházky a her, když se něco zobrazuje, a u žebříčku a seznamu odměn každých několik minut
 

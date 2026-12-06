@@ -168,6 +168,9 @@ Os três podem ser partilhados como [temas](./themes) e aplicados a partir do Wo
 :::info Limites da versão de teste
 - Só pode estar ativado um jogo de cada vez
 - As slots não podem usar as suas próprias imagens (símbolos ou imagem da máquina)
+- Só 1 recompensa
+- Música de espera dos dados: só faixas incluídas
+- O nome dos pontos não pode ser alterado (só o nome predefinido)
 - Sem CSS personalizado, e não é possível aplicar temas
 - Os overlays mostram uma marca de água: nos overlays de check-in e de jogos enquanto algo está a ser mostrado, e de poucos em poucos minutos na classificação e na lista de recompensas
 

@@ -136,7 +136,7 @@ Stream Toolkit offre una **versione di prova gratuita** e una **versione complet
     </tr>
     <tr>
       <td>Punti spettatori</td>
-      <td className="trial-cell">Solo 1 gioco attivo alla volta; la slot machine non può usare immagini tue; gli overlay mostrano una filigrana</td>
+      <td className="trial-cell">Solo 1 gioco attivo alla volta; la slot machine non può usare immagini tue; Solo 1 ricompensa; Musica di attesa dei dadi: solo brani integrati; Il nome dei punti non si può cambiare (solo quello predefinito); gli overlay mostrano una filigrana</td>
       <td className="pro-cell"><span className="dot ok"></span> Nessun limite</td>
     </tr>
     <tr>

@@ -168,6 +168,9 @@ Alle drie kunnen als [thema's](./themes) worden gedeeld en vanuit de Workshop wo
 :::info Beperkingen van de proefversie
 - Er kan maar één spel tegelijk aan staan
 - De gokkast kan geen eigen afbeeldingen gebruiken (symbolen of afbeelding gokkast)
+- Maar 1 beloning
+- Wachtmuziek bij dobbelen: alleen ingebouwde nummers
+- Naam van de punten niet aan te passen (alleen standaardnaam)
 - Geen aangepaste CSS, en thema's kunnen niet worden toegepast
 - De overlays tonen een watermerk: op de check-in- en spellenoverlays zolang er iets wordt getoond, en om de paar minuten op de ranglijst en de beloningenlijst
 

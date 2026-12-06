@@ -168,6 +168,9 @@ Wszystkie trzy można udostępniać jako [motywy](./themes) i stosować ze Steam
 :::info Wersja próbna
 - Naraz może być włączona tylko jedna gra
 - Jednoręki bandyta nie może używać własnych obrazów (symboli ani obrazu automatu)
+- Tylko 1 nagroda
+- Muzyka oczekiwania w kościach: tylko wbudowane utwory
+- Nie można zmienić nazwy punktów (tylko domyślna)
 - Brak własnego CSS i nie można stosować motywów
 - Nakładki wyświetlają znak wodny: na nakładkach obecności i gier, gdy coś jest wyświetlane, a na rankingu i liście nagród co kilka minut
 

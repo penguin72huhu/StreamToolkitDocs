@@ -136,7 +136,7 @@ Stream Toolkit nabízí **bezplatnou zkušební verzi** a **plnou verzi**. Zkuš
     </tr>
     <tr>
       <td>Body diváků</td>
-      <td className="trial-cell">Zapnutá může být jen 1 hra najednou; automat nemůže používat vlastní obrázky; overlaye zobrazují vodoznak</td>
+      <td className="trial-cell">Zapnutá může být jen 1 hra najednou; automat nemůže používat vlastní obrázky; Jen 1 odměna; Hudba při čekání na kostky: jen vestavěné skladby; Název bodů nelze změnit (jen výchozí název); overlaye zobrazují vodoznak</td>
       <td className="pro-cell"><span className="dot ok"></span> Bez omezení</td>
     </tr>
     <tr>

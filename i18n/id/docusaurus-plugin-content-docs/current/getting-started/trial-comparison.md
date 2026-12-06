@@ -136,7 +136,7 @@ Stream Toolkit menyediakan **versi uji coba gratis** dan **versi penuh**. Versi 
     </tr>
     <tr>
       <td>Poin Penonton</td>
-      <td className="trial-cell">Hanya 1 permainan aktif dalam satu waktu; slot tidak bisa memakai gambar sendiri; overlay menampilkan watermark</td>
+      <td className="trial-cell">Hanya 1 permainan aktif dalam satu waktu; slot tidak bisa memakai gambar sendiri; Hanya 1 hadiah; Musik tunggu dadu: hanya lagu bawaan; Nama poin tidak bisa diubah (hanya nama bawaan); overlay menampilkan watermark</td>
       <td className="pro-cell"><span className="dot ok"></span> Tanpa batasan</td>
     </tr>
     <tr>

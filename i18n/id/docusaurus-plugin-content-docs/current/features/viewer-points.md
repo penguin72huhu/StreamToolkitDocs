@@ -168,6 +168,9 @@ Ketiganya bisa dibagikan sebagai [gaya tema](./themes) dan diterapkan dari Steam
 :::info Batasan Versi Uji Coba
 - Hanya satu permainan yang bisa aktif dalam satu waktu
 - Slot tidak bisa memakai gambar Anda sendiri (simbol atau gambar mesin)
+- Hanya 1 hadiah
+- Musik tunggu dadu: hanya lagu bawaan
+- Nama poin tidak bisa diubah (hanya nama bawaan)
 - Tidak ada CSS kustom, dan tema tidak bisa diterapkan
 - Overlay menampilkan watermark: pada overlay absen dan permainan saat sesuatu sedang tampil, dan setiap beberapa menit pada papan peringkat dan daftar hadiah
 

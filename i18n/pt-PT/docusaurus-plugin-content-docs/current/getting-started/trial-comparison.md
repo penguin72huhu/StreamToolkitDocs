@@ -136,7 +136,7 @@ O Stream Toolkit oferece uma **versão de teste gratuita** e uma **versão compl
     </tr>
     <tr>
       <td>Pontos de espectadores</td>
-      <td className="trial-cell">Só 1 jogo ativo de cada vez; as slots não podem usar as suas próprias imagens; os overlays mostram uma marca de água</td>
+      <td className="trial-cell">Só 1 jogo ativo de cada vez; as slots não podem usar as suas próprias imagens; Só 1 recompensa; Música de espera dos dados: só faixas incluídas; O nome dos pontos não pode ser alterado (só o nome predefinido); os overlays mostram uma marca de água</td>
       <td className="pro-cell"><span className="dot ok"></span> Sem limites</td>
     </tr>
     <tr>

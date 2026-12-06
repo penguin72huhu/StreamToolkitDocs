@@ -168,6 +168,9 @@ Cả ba đều có thể chia sẻ dưới dạng [chủ đề giao diện](./th
 :::info Giới hạn phiên bản dùng thử
 - Chỉ bật được một trò chơi mỗi lúc
 - Máy xèng không dùng được hình của riêng bạn (biểu tượng hoặc ảnh máy xèng)
+- Chỉ 1 phần thưởng
+- Nhạc chờ xúc xắc: chỉ dùng bài có sẵn
+- Không đổi được tên điểm (chỉ dùng tên mặc định)
 - Không có CSS tùy chỉnh và không áp dụng được chủ đề
 - Overlay hiển thị hình mờ: trên overlay điểm danh và trò chơi khi đang hiển thị nội dung, và cứ vài phút một lần trên bảng xếp hạng và danh sách phần thưởng
 

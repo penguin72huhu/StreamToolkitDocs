@@ -136,7 +136,7 @@ Stream Toolkit 提供**免費試用版**與**正式版**。試用版沒有時間
     </tr>
     <tr>
       <td>觀眾點數</td>
-      <td className="trial-cell">一次只能開啟 1 個遊戲；拉霸不能使用自己的圖片；OBS 畫面顯示浮水印</td>
+      <td className="trial-cell">一次只能開啟 1 個遊戲；拉霸不能使用自己的圖片；兌換獎勵只能 1 個；骰子等待音樂只能用內建曲目；點數名稱不能自訂（只用預設名稱）；OBS 畫面顯示浮水印</td>
       <td className="pro-cell"><span className="dot ok"></span> 無限制</td>
     </tr>
     <tr>

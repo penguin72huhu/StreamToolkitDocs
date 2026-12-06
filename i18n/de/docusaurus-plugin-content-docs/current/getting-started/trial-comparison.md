@@ -136,7 +136,7 @@ Stream Toolkit bietet eine **kostenlose Testversion** und eine **Vollversion**. 
     </tr>
     <tr>
       <td>Zuschauerpunkte</td>
-      <td className="trial-cell">Nur 1 Spiel gleichzeitig aktiv; im Spielautomaten keine eigenen Bilder; Overlays zeigen ein Wasserzeichen</td>
+      <td className="trial-cell">Nur 1 Spiel gleichzeitig aktiv; im Spielautomaten keine eigenen Bilder; Nur 1 Belohnung; Wartemusik beim Würfeln: nur integrierte Titel; Punktename nicht änderbar (nur Standardname); Overlays zeigen ein Wasserzeichen</td>
       <td className="pro-cell"><span className="dot ok"></span> Keine Einschränkungen</td>
     </tr>
     <tr>
