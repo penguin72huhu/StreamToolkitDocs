@@ -135,6 +135,11 @@ Stream Toolkit มี **เวอร์ชันทดลองใช้งา�
       <td className="pro-cell"><span className="dot ok"></span> ไม่จำกัดจำนวน</td>
     </tr>
     <tr>
+      <td>แต้มผู้ชม</td>
+      <td className="trial-cell">เปิดเกมได้ครั้งละ 1 เกม; สล็อตใช้รูปของตัวเองไม่ได้; โอเวอร์เลย์มีลายน้ำ</td>
+      <td className="pro-cell"><span className="dot ok"></span> ไม่จำกัด</td>
+    </tr>
+    <tr>
       <td>แชทบอท</td>
       <td className="trial-cell">เดโม: ข้อความตั้งเวลาและการตอบกลับตามคีย์เวิร์ดอย่างละ 1 รายการ และท้ายข้อความจะมี (by StreamToolkit)</td>
       <td className="pro-cell"><span className="dot ok"></span> ไม่จำกัดจำนวน</td>

@@ -49,6 +49,7 @@ const sidebars = {
         'features/chat-bot',
         'features/fan-alert',
         'features/birthday-alert',
+        'features/viewer-points',
         'features/goal',
         'features/timer',
         'features/clock',

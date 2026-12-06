@@ -135,6 +135,11 @@ Stream Toolkit предлагает **бесплатную пробную вер
       <td className="pro-cell"><span className="dot ok"></span> Без ограничений по количеству</td>
     </tr>
     <tr>
+      <td>Очки зрителей</td>
+      <td className="trial-cell">Одновременно может быть включена только 1 игра; в слотах нельзя использовать свои изображения; на оверлеях отображается водяной знак</td>
+      <td className="pro-cell"><span className="dot ok"></span> Без ограничений</td>
+    </tr>
+    <tr>
       <td>Чат-бот</td>
       <td className="trial-cell">Демо: 1 сообщение по таймеру и 1 ответ на команду; в конце сообщений добавляется (by StreamToolkit).</td>
       <td className="pro-cell"><span className="dot ok"></span> Без ограничений по количеству</td>

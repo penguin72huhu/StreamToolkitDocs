@@ -135,6 +135,11 @@ Stream Toolkit biedt een **gratis proefversie** en een **volledige versie**. De 
       <td className="pro-cell"><span className="dot ok"></span> Geen kwantiteitslimiet</td>
     </tr>
     <tr>
+      <td>Kijkerspunten</td>
+      <td className="trial-cell">Maar 1 spel tegelijk aan; de gokkast kan geen eigen afbeeldingen gebruiken; overlays tonen een watermerk</td>
+      <td className="pro-cell"><span className="dot ok"></span> Geen limieten</td>
+    </tr>
+    <tr>
       <td>Chatbot</td>
       <td className="trial-cell">Demo: 1 getimed bericht en 1 antwoord op een trefwoord; berichten eindigen met (by StreamToolkit).</td>
       <td className="pro-cell"><span className="dot ok"></span> Geen kwantiteitslimiet</td>

@@ -135,6 +135,11 @@ Stream Toolkit 提供**免费试用版**与**正式版**。试用版没有时间
       <td className="pro-cell"><span className="dot ok"></span> 无数量限制</td>
     </tr>
     <tr>
+      <td>观众点数</td>
+      <td className="trial-cell">一次只能开启 1 个游戏；拉霸不能使用自己的图片；OBS 画面显示水印</td>
+      <td className="pro-cell"><span className="dot ok"></span> 无限制</td>
+    </tr>
+    <tr>
       <td>聊天机器人</td>
       <td className="trial-cell">试用版：定时留言、关键字回复各限 1 条，消息结尾会加上 (by StreamToolkit)。</td>
       <td className="pro-cell"><span className="dot ok"></span> 无数量限制</td>

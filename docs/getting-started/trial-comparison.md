@@ -135,6 +135,11 @@ Stream Toolkit offers a **free trial version** and a **full version**. The trial
       <td className="pro-cell"><span className="dot ok"></span> No quantity limit</td>
     </tr>
     <tr>
+      <td>Viewer Points</td>
+      <td className="trial-cell">Only 1 game on at a time; slots can't use your own pictures; overlays show a watermark</td>
+      <td className="pro-cell"><span className="dot ok"></span> No limits</td>
+    </tr>
+    <tr>
       <td>Chat Bot</td>
       <td className="trial-cell">Demo: 1 timed message and 1 keyword reply; messages end with (by StreamToolkit).</td>
       <td className="pro-cell"><span className="dot ok"></span> No quantity limit</td>

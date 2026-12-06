@@ -135,6 +135,11 @@ Stream Toolkit은 **무료 체험판**과 **정식판**을 제공합니다. 체�
       <td className="pro-cell"><span className="dot ok"></span> 수량 제한 없음</td>
     </tr>
     <tr>
+      <td>시청자 포인트</td>
+      <td className="trial-cell">한 번에 게임 1개만 켤 수 있음, 슬롯머신에 내 이미지 사용 불가, 오버레이에 워터마크 표시</td>
+      <td className="pro-cell"><span className="dot ok"></span> 제한 없음</td>
+    </tr>
+    <tr>
       <td>채팅 봇</td>
       <td className="trial-cell">체험판: 정기 메시지와 키워드 응답은 각각 1개까지이며, 메시지 끝에 (by StreamToolkit)가 붙습니다.</td>
       <td className="pro-cell"><span className="dot ok"></span> 수량 제한 없음</td>

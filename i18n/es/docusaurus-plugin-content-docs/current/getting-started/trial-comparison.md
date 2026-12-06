@@ -135,6 +135,11 @@ Stream Toolkit ofrece una **versión de prueba gratuita** y una **versión compl
       <td className="pro-cell"><span className="dot ok"></span> Sin límite de cantidad</td>
     </tr>
     <tr>
+      <td>Puntos de espectadores</td>
+      <td className="trial-cell">Solo 1 juego activo a la vez; las tragamonedas no pueden usar tus propias imágenes; los overlays muestran una marca de agua</td>
+      <td className="pro-cell"><span className="dot ok"></span> Sin límites</td>
+    </tr>
+    <tr>
       <td>Bot de chat</td>
       <td className="trial-cell">Demo: 1 mensaje programado y 1 respuesta por palabra clave; los mensajes terminan con (by StreamToolkit).</td>
       <td className="pro-cell"><span className="dot ok"></span> Sin límite de cantidad</td>

@@ -135,6 +135,11 @@ Stream Toolkit cung cấp **phiên bản dùng thử miễn phí** và **phiên 
       <td className="pro-cell"><span className="dot ok"></span> Không giới hạn số lượng</td>
     </tr>
     <tr>
+      <td>Điểm người xem</td>
+      <td className="trial-cell">Chỉ bật được 1 trò chơi mỗi lúc; máy xèng không dùng được hình riêng; overlay có hình mờ</td>
+      <td className="pro-cell"><span className="dot ok"></span> Không giới hạn</td>
+    </tr>
+    <tr>
       <td>Bot trò chuyện</td>
       <td className="trial-cell">Bản dùng thử: 1 tin nhắn định kỳ và 1 trả lời theo từ khóa; cuối tin nhắn sẽ có (by StreamToolkit).</td>
       <td className="pro-cell"><span className="dot ok"></span> Không giới hạn số lượng</td>

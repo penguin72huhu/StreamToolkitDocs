@@ -135,6 +135,11 @@ Stream Toolkit erbjuder en **gratis testversion** och en **fullständig version*
       <td className="pro-cell"><span className="dot ok"></span> Ingen mängdbegränsning</td>
     </tr>
     <tr>
+      <td>Tittarpoäng</td>
+      <td className="trial-cell">Bara 1 spel på åt gången; enarmad bandit kan inte använda egna bilder; overlayerna visar en vattenstämpel</td>
+      <td className="pro-cell"><span className="dot ok"></span> Inga begränsningar</td>
+    </tr>
+    <tr>
       <td>Chattbot</td>
       <td className="trial-cell">Demo: 1 tidsinställt meddelande och 1 svar på nyckelord; meddelanden avslutas med (by StreamToolkit).</td>
       <td className="pro-cell"><span className="dot ok"></span> Ingen mängdbegränsning</td>

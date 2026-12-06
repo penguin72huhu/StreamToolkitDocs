@@ -135,6 +135,11 @@ Stream Toolkit nabízí **bezplatnou zkušební verzi** a **plnou verzi**. Zkuš
       <td className="pro-cell"><span className="dot ok"></span> Bez kapacitního omezení</td>
     </tr>
     <tr>
+      <td>Body diváků</td>
+      <td className="trial-cell">Zapnutá může být jen 1 hra najednou; automat nemůže používat vlastní obrázky; overlaye zobrazují vodoznak</td>
+      <td className="pro-cell"><span className="dot ok"></span> Bez omezení</td>
+    </tr>
+    <tr>
       <td>Chatovací bot</td>
       <td className="trial-cell">Demo: 1 pravidelná zpráva a 1 odpověď na klíčové slovo; zprávy končí textem (by StreamToolkit).</td>
       <td className="pro-cell"><span className="dot ok"></span> Bez kapacitního omezení</td>

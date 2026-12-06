@@ -135,6 +135,11 @@ Stream Toolkit, **ücretsiz bir deneme sürümü** ve **tam sürüm** sunar. Den
       <td className="pro-cell"><span className="dot ok"></span> Miktar sınırı yok</td>
     </tr>
     <tr>
+      <td>İzleyici Puanları</td>
+      <td className="trial-cell">Aynı anda yalnızca 1 oyun açık olabilir; slot makinesinde kendi görselleriniz kullanılamaz; overlay'lerde filigran görünür</td>
+      <td className="pro-cell"><span className="dot ok"></span> Sınırlama yok</td>
+    </tr>
+    <tr>
       <td>Sohbet Botu</td>
       <td className="trial-cell">Demo: 1 zamanlı mesaj ve 1 anahtar kelime yanıtı; mesajların sonuna (by StreamToolkit) eklenir.</td>
       <td className="pro-cell"><span className="dot ok"></span> Miktar sınırı yok</td>

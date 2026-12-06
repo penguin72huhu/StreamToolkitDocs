@@ -135,6 +135,11 @@ Stream Toolkit oferuje **bezpłatną wersję próbną** oraz **pełną wersję**
       <td className="pro-cell"><span className="dot ok"></span> Bez limitu ilości</td>
     </tr>
     <tr>
+      <td>Punkty widzów</td>
+      <td className="trial-cell">Tylko 1 gra włączona naraz; w jednorękim bandycie nie można używać własnych obrazów; nakładki wyświetlają znak wodny</td>
+      <td className="pro-cell"><span className="dot ok"></span> Bez ograniczeń</td>
+    </tr>
+    <tr>
       <td>Bot czatu</td>
       <td className="trial-cell">Demo: 1 wiadomość cykliczna i 1 odpowiedź na słowo kluczowe; wiadomości kończą się dopiskiem (by StreamToolkit).</td>
       <td className="pro-cell"><span className="dot ok"></span> Bez limitu ilości</td>

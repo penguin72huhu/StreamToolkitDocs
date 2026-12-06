@@ -135,6 +135,11 @@ Stream Toolkit には**無料試用版**と**製品版**があります。試用
       <td className="pro-cell"><span className="dot ok"></span> 数量制限なし</td>
     </tr>
     <tr>
+      <td>視聴者ポイント</td>
+      <td className="trial-cell">同時にオンにできるゲームは 1 つのみ。スロットで自分の画像は使用不可。オーバーレイに透かしが表示されます</td>
+      <td className="pro-cell"><span className="dot ok"></span> 制限なし</td>
+    </tr>
+    <tr>
       <td>チャットボット</td>
       <td className="trial-cell">体験版：定期メッセージとキーワード返信は各 1 件まで。メッセージの末尾に (by StreamToolkit) が付きます。</td>
       <td className="pro-cell"><span className="dot ok"></span> 数量制限なし</td>
